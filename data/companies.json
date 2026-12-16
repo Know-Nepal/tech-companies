@@ -323,6 +323,23 @@
         "youtube": "https://www.youtube.com/@deerhold1841"
       }
     },
+     {
+      "name": "Depth Nepal",
+      "logoName": "depth logo.png",
+      "establishedAt": 1704067200,
+      "location": "Katunje, Bhaktapur",
+      "website": "https://depthnepal.com/",
+      "email": "info@depthnepal.com",
+      "phone": " +977-9705198871",
+      "socials": {
+        "facebook": "https://www.facebook.com/depthnepal",
+        "github": null,
+        "instagram": "https://www.instagram.com/d/",
+        "linkedin": "https://www.linkedin.com/company/depthnepal",
+        "twitter": "null",
+        "youtube": "null"
+      }
+    },
     {
       "name": "Digi Technology Nepal",
       "logoName": "digitechnology.png",
